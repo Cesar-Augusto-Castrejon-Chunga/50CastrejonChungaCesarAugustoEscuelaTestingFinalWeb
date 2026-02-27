@@ -37,3 +37,9 @@ build/
 
 ### Mac OS ###
 .DS_Store
+
+# Serenity / Selenium temp files
+temp-chrome-profile/
+
+# IntelliJ (entire folder)
+.idea/
